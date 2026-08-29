@@ -1,0 +1,34 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+~$*
+.idea/
+.vscode/
+
+# Secrets — never commit
+*.env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+
+# Backend (Laravel) — vendor & build artifacts are ignored inside backend/.gitignore too
+backend/vendor/
+backend/node_modules/
+backend/public/build/
+backend/storage/*.key
+backend/.phpunit.result.cache
+
+# Mobile (Flutter)
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/**/GeneratedPluginRegistrant.*
+
+# Scratch
+/tmp/
+*.log
